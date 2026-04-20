@@ -315,7 +315,7 @@ class _RapportsScreenState extends State<RapportsScreen>
         const SizedBox(height: 8),
         const Text('Classement des étudiants',
             style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold)),
-        const SizedBox(height, 14),
+        const SizedBox(height: 14),
         Card(
           shape:
               RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
